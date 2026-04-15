@@ -1,0 +1,87 @@
+.add-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.add-cardInner {
+  padding: 18px;
+}
+
+.add-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.add-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.add-fieldFull {
+  grid-column: 1 / -1;
+}
+
+.add-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+.add-input {
+  height: 42px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.add-input:focus-visible {
+  outline: 3px solid rgba(0, 0, 0, 0.2);
+  outline-offset: 2px;
+}
+
+.add-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 13px;
+}
+
+.add-message.error {
+  color: #b91c1c;
+}
+
+.add-message.success {
+  color: #047857;
+}
+
+.add-submit {
+  grid-column: 1 / -1;
+  height: 42px;
+  border: 0;
+  border-radius: 10px;
+  background: #1f1f1f;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.add-submit:hover {
+  background: #2a2a2a;
+}
+
+.add-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .add-form {
+    grid-template-columns: 1fr;
+  }
+}
+
